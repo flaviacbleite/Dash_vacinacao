@@ -18,13 +18,7 @@ st.title('Painel de Vacinação')
 
 df = pd.read_csv('vacinacao_corrigido.csv')
 
-df.info()
-
 df['date'] = pd.to_datetime(df['date'])
-
-df.head()
-
-df['location'].unique()
 
 fig1 = px.line(df, x='date', y = 'total_vaccinations',
 
