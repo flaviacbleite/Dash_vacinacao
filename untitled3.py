@@ -7,7 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1RN5P06f9TeXj9T_yhFDpByLEiNHBjsS0
 """
 
-!pip install -q streamlit
 
 import pandas as pd
 import plotly.express as px
@@ -17,7 +16,7 @@ st.set_page_config(page_title= 'Vacinação', layout= 'wide')
 
 st.title('Painel de Vacinação')
 
-df = pd.read_csv('/content/vacinacao_corrigido.csv')
+df = pd.read_csv('vacinacao_corrigido.csv')
 
 df.info()
 
